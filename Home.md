@@ -1,0 +1,2 @@
+Welcome to the dgf wiki!
+Node.js is an open source,cross-platform javascript runtime enviroment for developing a diverse variety of server tools and applications.Although node.js is not a javascript frame work many of its basic modules are written in javascript.The runtime enviroments interprets java-script using Google's V8 javascript search engine.It is not a programing language but a minimal framework.So, javascript is a language.
